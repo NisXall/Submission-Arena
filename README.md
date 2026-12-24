@@ -1,2 +1,2 @@
 # Submission-Arena
-A app to compare and manage different version of same product
+A app to compare and manage different build of same product
